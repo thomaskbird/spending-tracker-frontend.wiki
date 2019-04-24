@@ -1,1 +1,1 @@
-Welcome to the spending-tracker-frontend wiki!
+Spending Tracker is an easy to use budgeting tool, it allows for quick and easy adding of transactions that can be expenses or income and recurring transactions. Once data is added, it's very easy to create budgets, tags and relate transactions to specific budgets through tagging. This makes it very easy to create independent information and associate it to other information for useful things like visualization and tracking.
